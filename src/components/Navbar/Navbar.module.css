@@ -1,0 +1,7 @@
+.bar{display:flex;align-items:center;gap:1rem;background:#b3dbff;padding:.5rem 1rem;border-radius:4px;margin:1rem 0;}
+.logo{height:42px;width:42px;object-fit:contain;}
+.spacer{flex:1;}
+.links{display:flex;gap:.5rem;}
+.button{background:#003366;color:#fff;border:none;padding:.5rem .9rem;font-size:.9rem;border-radius:3px;cursor:pointer;transition:.2s;}
+.button:hover{background:#004b99;}
+.active{background:#c40000;color:#fff;}
